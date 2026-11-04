@@ -48,7 +48,7 @@ export default function Hero() {
             className="group relative inline-flex items-center gap-4 pl-6 pr-1.5 py-1.5 bg-[#1a1a1a] text-white rounded-[1rem] font-sans text-[15px] font-medium transition-all hover:bg-black shadow-lg shadow-black/10 hover:shadow-xl hover:shadow-black/20 hover:-translate-y-0.5"
           >
             Talk to us
-            <span className="w-9 h-9 rounded-[0.6rem] bg-gradient-to-br from-orange-400 to-orange-500 flex items-center justify-center shadow-inner shadow-white/20 transition-transform group-hover:scale-105">
+            <span className="w-9 h-9 rounded-[0.6rem] bg-[#003D2C] flex items-center justify-center shadow-inner shadow-white/20 transition-transform group-hover:scale-105">
               <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 19L19 5M19 5H7M19 5v12"></path></svg>
             </span>
           </a>
@@ -67,6 +67,9 @@ export default function Hero() {
         {/* Left Side: Avatars and Stars */}
         <div className="flex items-center gap-4 px-6 py-4 md:py-0 bg-transparent min-w-max">
           <div className="flex -space-x-2">
+            <div className="w-8 h-8 rounded-full bg-white border border-neutral-200 shadow-sm flex items-center justify-center overflow-hidden relative z-40 p-[2px]">
+              <img src="/Anclone.png" alt="ANCLONE Logo" className="w-full h-full object-contain" />
+            </div>
             <div className="w-8 h-8 rounded-full bg-white border border-neutral-200 shadow-sm flex items-center justify-center overflow-hidden relative z-30">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="text-neutral-900">
                 <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
@@ -75,14 +78,14 @@ export default function Hero() {
               </svg>
             </div>
             <div className="w-8 h-8 rounded-full bg-white border border-neutral-200 shadow-sm flex items-center justify-center overflow-hidden relative z-20 p-[2px]">
-              <img src="/linksmeet.png" alt="LinksMeet Logo" className="w-full h-full object-contain" />
+              <img src="/linksmeet.png" alt="LINKSMEET Logo" className="w-full h-full object-contain" />
             </div>
             <div className="w-8 h-8 rounded-full bg-white border border-neutral-200 shadow-sm flex items-center justify-center overflow-hidden relative z-10 p-[2px]">
-              <img src="/logo-mail.jpg" alt="Mail Logo" className="w-full h-full object-cover rounded-full" />
+              <img src="/logo-mail.jpg" alt="Expantra Logo" className="w-full h-full object-cover rounded-full" />
             </div>
           </div>
           <div className="flex flex-col">
-            <div className="flex gap-0.5 text-orange-500">
+            <div className="flex gap-0.5 text-[#003D2C]">
               <svg className="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
               <svg className="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
               <svg className="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
@@ -117,16 +120,24 @@ export default function Hero() {
                       {/* Expantra Logo */}
                       <div className="flex items-center justify-center shrink-0 px-4 transition-all cursor-default">
                         <div className="flex items-center gap-2">
-                          <img src="/logo-mail.jpg" alt="SailMail" className="w-7 h-7 object-cover rounded-full" />
+                          <img src="/logo-mail.jpg" alt="Expantra" className="w-7 h-7 object-cover rounded-full" />
                           <span className="text-xl font-bold tracking-tight text-neutral-900">EXPANTRA</span>
                         </div>
                       </div>
 
-                      {/* LinksMeet Logo */}
+                      {/* LINKSMEET Logo */}
                       <div className="flex items-center justify-center shrink-0 px-4 transition-all cursor-default">
                         <div className="flex items-center gap-2">
-                          <img src="/linksmeet.png" alt="LinksMeet" className="w-7 h-7 object-contain" />
-                          <span className="text-[1.35rem] font-bold text-neutral-900 tracking-tight">LinksMeet</span>
+                          <img src="/linksmeet.png" alt="LINKSMEET" className="w-7 h-7 object-contain" />
+                          <span className="text-xl font-bold tracking-tight text-neutral-900">LINKSMEET</span>
+                        </div>
+                      </div>
+
+                      {/* ANCLONE Logo */}
+                      <div className="flex items-center justify-center shrink-0 px-4 transition-all cursor-default">
+                        <div className="flex items-center gap-2">
+                          <img src="/Anclone.png" alt="ANCLONE" className="w-7 h-7 object-contain" />
+                          <span className="text-xl font-bold tracking-tight text-neutral-900">ANCLONE</span>
                         </div>
                       </div>
                     </React.Fragment>

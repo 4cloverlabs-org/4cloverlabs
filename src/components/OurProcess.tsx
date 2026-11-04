@@ -107,7 +107,7 @@ function ProcessCard({ step, index, isActive, setActiveIndex }: ProcessCardProps
       }}
       className={`group relative p-8 md:p-10 rounded-3xl cursor-pointer transition-all duration-500 overflow-hidden ${
         isActive 
-          ? 'bg-[#E85F1E] text-white shadow-[0_20px_40px_-15px_rgba(232,95,30,0.3)]' 
+          ? 'bg-[#003D2C] text-white shadow-[0_20px_40px_-15px_rgba(0,61,44,0.3)]' 
           : 'bg-[#ECECEC] text-neutral-900 hover:bg-[#e2e2e2]'
       }`}
     >
@@ -145,7 +145,7 @@ export default function ProcessSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="font-mono text-sm font-semibold text-[#E85F1E] tracking-widest mb-6 block"
+            className="font-mono text-sm font-semibold text-[#003D2C] tracking-widest mb-6 block"
           >
             [ OUR PROCESS ]
           </motion.span>

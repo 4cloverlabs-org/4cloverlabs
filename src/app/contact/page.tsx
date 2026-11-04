@@ -11,7 +11,7 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen bg-[var(--background)] overflow-x-hidden selection:bg-[#ff4f00] selection:text-white flex flex-col">
+    <div className="min-h-screen bg-[var(--background)] overflow-x-hidden selection:bg-[#003D2C] selection:text-white flex flex-col">
       <Header />
 
       <main className="flex-grow pt-32 pb-24 px-4 md:px-8">
@@ -27,7 +27,7 @@ export default function ContactPage() {
             <div className="space-y-8">
               {/* Info Item */}
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-orange-50 text-[#ff4f00]">
+                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-[#003D2C]/10 text-[#003D2C]">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
@@ -38,7 +38,7 @@ export default function ContactPage() {
 
               {/* Info Item */}
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-orange-50 text-[#ff4f00]">
+                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-[#003D2C]/10 text-[#003D2C]">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
@@ -49,7 +49,7 @@ export default function ContactPage() {
 
               {/* Info Item */}
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-orange-50 text-[#ff4f00]">
+                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-[#003D2C]/10 text-[#003D2C]">
                   <Clock className="w-5 h-5" />
                 </div>
                 <div>
@@ -60,7 +60,7 @@ export default function ContactPage() {
 
               {/* Info Item */}
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-orange-50 text-[#ff4f00]">
+                <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-xl bg-[#003D2C]/10 text-[#003D2C]">
                   <Zap className="w-5 h-5" />
                 </div>
                 <div>
@@ -74,7 +74,7 @@ export default function ContactPage() {
           {/* Right Column: Contact Form */}
           <div className="lg:col-span-7 bg-[#fcfaf8] rounded-3xl p-8 md:p-12 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-neutral-100 flex flex-col justify-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-sm border border-neutral-100 mb-6 self-start">
-              <Asterisk className="w-4 h-4 text-[#ff4f00]" />
+              <Asterisk className="w-4 h-4 text-[#003D2C]" />
               <span className="text-sm font-semibold text-neutral-800">Get In Touch</span>
             </div>
 
@@ -90,7 +90,7 @@ export default function ContactPage() {
                   <input
                     type="text"
                     placeholder="Your Name"
-                    className="w-full px-5 py-4 rounded-xl bg-[#fff2ea]/60 border border-[#ffe0cc] text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#ff4f00]/20 focus:border-[#ff4f00] transition-all"
+                    className="w-full px-5 py-4 rounded-xl bg-[#003D2C]/5 border border-[#003D2C]/15 text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#003D2C]/20 focus:border-[#003D2C] transition-all"
                   />
                 </div>
                 {/* Email Address */}
@@ -98,7 +98,7 @@ export default function ContactPage() {
                   <input
                     type="email"
                     placeholder="Email Address"
-                    className="w-full px-5 py-4 rounded-xl bg-[#fff2ea]/60 border border-[#ffe0cc] text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#ff4f00]/20 focus:border-[#ff4f00] transition-all"
+                    className="w-full px-5 py-4 rounded-xl bg-[#003D2C]/5 border border-[#003D2C]/15 text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#003D2C]/20 focus:border-[#003D2C] transition-all"
                   />
                 </div>
                 {/* Phone Number */}
@@ -106,14 +106,14 @@ export default function ContactPage() {
                   <input
                     type="tel"
                     placeholder="Phone Number (optional)"
-                    className="w-full px-5 py-4 rounded-xl bg-[#fff2ea]/60 border border-[#ffe0cc] text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#ff4f00]/20 focus:border-[#ff4f00] transition-all"
+                    className="w-full px-5 py-4 rounded-xl bg-[#003D2C]/5 border border-[#003D2C]/15 text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#003D2C]/20 focus:border-[#003D2C] transition-all"
                   />
                 </div>
                 {/* Service */}
                 <div className="relative">
                   <select
                     defaultValue=""
-                    className="w-full px-5 py-4 rounded-xl bg-[#fff2ea]/60 border border-[#ffe0cc] text-neutral-900 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#ff4f00]/20 focus:border-[#ff4f00] transition-all appearance-none cursor-pointer"
+                    className="w-full px-5 py-4 rounded-xl bg-[#003D2C]/5 border border-[#003D2C]/15 text-neutral-900 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#003D2C]/20 focus:border-[#003D2C] transition-all appearance-none cursor-pointer"
                   >
                     <option value="" disabled hidden>What are you interested in?</option>
                     <option value="exploring">Just exploring</option>
@@ -134,7 +134,7 @@ export default function ContactPage() {
                 <textarea
                   placeholder="Tell us more"
                   rows={5}
-                  className="w-full px-5 py-4 rounded-xl bg-[#fff2ea]/60 border border-[#ffe0cc] text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#ff4f00]/20 focus:border-[#ff4f00] transition-all resize-none"
+                  className="w-full px-5 py-4 rounded-xl bg-[#003D2C]/5 border border-[#003D2C]/15 text-neutral-900 placeholder:text-neutral-500 text-[15px] focus:outline-none focus:ring-2 focus:ring-[#003D2C]/20 focus:border-[#003D2C] transition-all resize-none"
                 ></textarea>
               </div>
 
@@ -142,11 +142,11 @@ export default function ContactPage() {
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-3 px-8 py-3.5 bg-[#ff4f00] text-white font-semibold rounded-full hover:bg-[#e64600] transition-colors shadow-lg shadow-[#ff4f00]/20"
+                  className="inline-flex items-center gap-3 px-8 py-3.5 bg-[#003D2C] text-white font-semibold rounded-full hover:bg-[#002b1f] transition-colors shadow-lg shadow-[#003D2C]/20"
                 >
                   Send Message
                   <div className="w-7 h-7 rounded-full bg-white flex items-center justify-center">
-                    <ArrowUpRight className="w-4 h-4 text-[#ff4f00]" />
+                    <ArrowUpRight className="w-4 h-4 text-[#003D2C]" />
                   </div>
                 </button>
               </div>

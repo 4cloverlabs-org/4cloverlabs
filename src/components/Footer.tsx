@@ -2,6 +2,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { Mail, MapPin, Clock } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -20,26 +21,18 @@ export default function Footer() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8">
 
         {/* Top Section */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8 pb-16 border-b border-white/10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-16 border-b border-white/10">
 
-          {/* Brand & Mission (Col 1-5) */}
-          <div className="md:col-span-5 flex flex-col gap-6">
-            <Link href="/" className="flex items-center gap-2" style={{ textDecoration: "none" }}>
-              <img
-                src="/4cloverlabs-black-withoutbg.png"
-                alt="4CloverLabs Logo"
-                style={{
-                  width: "1.75rem",
-                  height: "1.75rem",
-                  objectFit: "contain",
-                }}
-              />
+          {/* Brand & Mission (Col 1-4) */}
+          <div className="lg:col-span-4 flex flex-col gap-6">
+            <Link href="/" className="inline-flex items-center" style={{ textDecoration: "none" }}>
               <span style={{
                 fontSize: "1.25rem",
                 fontFamily: "var(--font-sans), sans-serif",
                 fontWeight: 600,
                 color: "#ffffff",
                 letterSpacing: "-0.03em",
+                lineHeight: 1,
               }}>
                 4cloverlabs
               </span>
@@ -47,58 +40,93 @@ export default function Footer() {
             <p className="font-sans text-sm text-neutral-400 leading-relaxed max-w-sm m-0">
               We build AI systems and launch independent ventures. A focused studio process that takes a raw concept to a live, revenue-ready business.
             </p>
-            <div className="font-mono text-[10px] text-neutral-500 uppercase tracking-widest mt-2">
-              Building companies since 2025.
-            </div>
           </div>
 
-          {/* Nav Links Wrapper (Col 6-9) */}
-          <div className="md:col-span-4 grid grid-cols-2 gap-8">
-            {/* Pages Navigation */}
-            <div className="flex flex-col gap-6">
-              <h3 className=" text-[11px] font-semibold text-neutral-500 uppercase tracking-widest m-0">
-                Pages
-              </h3>
-              <ul className="flex flex-col gap-3 p-0 m-0 list-none">
-                <li><Link href="/" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Home</Link></li>
-                <li><Link href="/about" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">About</Link></li>
-                <li><Link href="/portfolio" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Portfolio</Link></li>
-                <li><Link href="/blog" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Blog</Link></li>
-                <li><Link href="/contact" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Contact</Link></li>
-              </ul>
-            </div>
+          {/* Navigation (Col 5-6) */}
+          <div className="lg:col-span-2 flex flex-col gap-6">
+            <h3 className="text-[11px] font-semibold text-neutral-500 uppercase tracking-widest m-0">
+              Pages
+            </h3>
+            <ul className="flex flex-col gap-3 p-0 m-0 list-none">
+              <li><Link href="/" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Home</Link></li>
+              <li><Link href="/about" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">About</Link></li>
+              <li><Link href="/portfolio" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Portfolio</Link></li>
+              <li><Link href="/blog" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Blog</Link></li>
+              <li><Link href="/contact" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Contact</Link></li>
+            </ul>
+          </div>
 
-            {/* Sections Navigation */}
-            <div className="flex flex-col gap-6">
-              <h3 className=" text-[11px] font-semibold text-neutral-500 uppercase tracking-widest m-0">
-                Sections
-              </h3>
-              <ul className="flex flex-col gap-3 p-0 m-0 list-none">
-                <li><Link href="/#capabilities" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">What We Do</Link></li>
-                <li><Link href="/#process" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Our Process</Link></li>
-                <li><Link href="/#contact" className="font-sans text-sm text-neutral-300 hover:text-white transition-colors">Get in Touch</Link></li>
-              </ul>
+          {/* Contact Information (Col 7-9) */}
+          <div className="lg:col-span-3 flex flex-col gap-6">
+            <h3 className="text-[11px] font-semibold text-neutral-500 uppercase tracking-widest m-0">
+              Contact
+            </h3>
+            <div className="flex flex-col gap-4">
+              <div className="flex items-start gap-3">
+                <div className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-0.5 text-neutral-400">
+                  <Mail className="w-4 h-4" />
+                </div>
+                <div>
+                  <span className="block text-[10px] font-mono uppercase tracking-wider text-neutral-500 mb-0.5">
+                    Email
+                  </span>
+                  <a
+                    href="mailto:founder@4cloverlabs.com"
+                    className="font-sans text-sm text-neutral-300 hover:text-white transition-colors break-all"
+                  >
+                    founder@4cloverlabs.com
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <div className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-0.5 text-neutral-400">
+                  <MapPin className="w-4 h-4" />
+                </div>
+                <div>
+                  <span className="block text-[10px] font-mono uppercase tracking-wider text-neutral-500 mb-0.5">
+                    Based In
+                  </span>
+                  <span className="font-sans text-sm text-neutral-300">
+                    Hyderabad, India
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <div className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-0.5 text-neutral-400">
+                  <Clock className="w-4 h-4" />
+                </div>
+                <div>
+                  <span className="block text-[10px] font-mono uppercase tracking-wider text-neutral-500 mb-0.5">
+                    Office Hours
+                  </span>
+                  <span className="font-sans text-sm text-neutral-300 leading-snug">
+                    Mon – Fri: 10:00 AM – 7:00 PM IST
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
 
           {/* Newsletter (Col 10-12) */}
-          <div className="md:col-span-3 flex flex-col gap-6">
-            <h3 className=" text-[11px] font-semibold text-neutral-500 uppercase tracking-widest m-0">
+          <div className="lg:col-span-3 flex flex-col gap-6">
+            <h3 className="text-[11px] font-semibold text-neutral-500 uppercase tracking-widest m-0">
               Signal
             </h3>
             <p className="font-sans text-sm text-neutral-400 m-0">
-              Updates on what we're building. No spam.
+              Updates on what we&apos;re building. No spam.
             </p>
             <form className="flex w-full mt-2" onSubmit={(e) => e.preventDefault()}>
               <input
                 type="email"
                 placeholder="Enter email"
-                className="flex-1 bg-white/5 border border-white/10 rounded-l-lg px-4 py-2.5 text-sm text-white placeholder:text-neutral-600 focus:outline-none focus:border-white/30 transition-colors"
+                className="flex-1 min-w-0 bg-white/5 border border-white/10 rounded-l-lg px-4 py-2.5 text-sm text-white placeholder:text-neutral-600 focus:outline-none focus:border-white/30 transition-colors"
                 required
               />
               <button
                 type="submit"
-                className="bg-white text-black px-6 py-2.5 text-sm font-semibold rounded-r-lg hover:bg-neutral-200 transition-colors"
+                className="bg-white text-black px-5 py-2.5 text-sm font-semibold rounded-r-lg hover:bg-neutral-200 transition-colors shrink-0"
               >
                 Join
               </button>
@@ -110,7 +138,7 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="flex flex-col sm:flex-row justify-between items-center pt-8 gap-4">
           <div className="font-mono text-[10px] text-neutral-500 uppercase tracking-widest">
-            © {new Date().getFullYear()} 4CLOVERLABS
+            © {new Date().getFullYear()} 4CLOVERLABS LLP
           </div>
 
           <div className="flex items-center gap-6">

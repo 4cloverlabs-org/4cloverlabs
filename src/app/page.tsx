@@ -10,7 +10,7 @@ import { BlueprintGrid, SectionWatermark, DotGrid } from "@/components/AbstractP
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[var(--background)] overflow-x-clip selection:bg-[#ff4f00] selection:text-white">
+    <div className="min-h-screen bg-[var(--background)] overflow-x-clip selection:bg-[#003D2C] selection:text-white">
       <Header />
 
       <main className="relative w-full">

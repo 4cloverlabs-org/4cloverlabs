@@ -46,7 +46,7 @@ export default function Features() {
               hidden: { opacity: 0, y: 15 },
               visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
             }}
-            className="font-mono text-sm font-semibold text-[#ff4f00] tracking-widest mb-6"
+            className="font-mono text-sm font-semibold text-[#003D2C] tracking-widest mb-6"
           >
             [ WHAT WE DO ]
           </motion.span>
@@ -110,15 +110,15 @@ export default function Features() {
               {/* Check 1 */}
               <div className="flex-1 bg-[#1c1c1c]/92 rounded-t-3xl rounded-b-xl mb-1 flex items-center justify-between px-6 transition-transform hover:scale-[1.02] cursor-default z-30 shadow-lg">
                 <span className="text-lg md:text-xl font-semibold text-white tracking-tight">{card01.steps[0]}</span>
-                <div className="w-12 h-12 rounded-full bg-[#ff5500]/92 flex items-center justify-center text-white">
+                <div className="w-12 h-12 rounded-full bg-[#003D2C] flex items-center justify-center text-white">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
                 </div>
               </div>
 
               {/* Check 2 */}
-              <div className="flex-1 bg-gradient-to-r from-[#ff6b2b]/92 to-[#ff5500]/92 rounded-xl mb-1 flex items-center justify-between px-6 transition-transform hover:scale-[1.02] cursor-default z-20 shadow-lg">
+              <div className="flex-1 bg-gradient-to-r from-[#004D38] to-[#003D2C] rounded-xl mb-1 flex items-center justify-between px-6 transition-transform hover:scale-[1.02] cursor-default z-20 shadow-lg">
                 <span className="text-lg md:text-xl font-semibold text-white tracking-tight">{card01.steps[1]}</span>
-                <div className="w-12 h-12 rounded-full bg-white/92 flex items-center justify-center text-[#ff5500]">
+                <div className="w-12 h-12 rounded-full bg-white/92 flex items-center justify-center text-[#003D2C]">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
                 </div>
               </div>
@@ -126,7 +126,7 @@ export default function Features() {
               {/* Check 3 */}
               <div className="flex-1 bg-white/92 rounded-xl mb-1 flex items-center justify-between px-6 transition-transform hover:scale-[1.02] cursor-default z-10 shadow-lg">
                 <span className="text-lg md:text-xl font-semibold text-black tracking-tight">{card01.steps[2]}</span>
-                <div className="w-12 h-12 rounded-full bg-[#ff5500]/92 flex items-center justify-center text-white">
+                <div className="w-12 h-12 rounded-full bg-[#003D2C] flex items-center justify-center text-white">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
                 </div>
               </div>
@@ -134,7 +134,7 @@ export default function Features() {
               {/* Check 4 */}
               <div className="flex-1 bg-[#2a2a2a]/92 rounded-b-3xl rounded-t-xl flex items-center justify-between px-6 transition-transform hover:scale-[1.02] cursor-default z-0">
                 <span className="text-lg md:text-xl font-semibold text-white tracking-tight">{card01.steps[3]}</span>
-                <div className="w-12 h-12 rounded-full bg-[#151515]/92 flex items-center justify-center text-[#ff5500]">
+                <div className="w-12 h-12 rounded-full bg-[#151515]/92 flex items-center justify-center text-[#003D2C]">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
                 </div>
               </div>
@@ -147,9 +147,9 @@ export default function Features() {
               hidden: { opacity: 0, y: 40, scale: 0.98 },
               visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.7, ease: "easeOut" } }
             }}
-            className="group relative flex flex-col min-h-[500px] lg:h-[520px] rounded-[2rem] overflow-hidden bg-gradient-to-b from-[#ff7a33]/92 to-[#e64c00]/92 backdrop-blur-md shadow-xl p-5 transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
+            className="group relative flex flex-col min-h-[500px] lg:h-[520px] rounded-[2rem] overflow-hidden bg-gradient-to-b from-[#004D38] to-[#003D2C] backdrop-blur-md shadow-xl p-5 transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
           >
-            {/* Grid background on orange */}
+            {/* Grid background on dark green */}
             <div className="absolute inset-0 pointer-events-none opacity-20" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.3) 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
 
             {/* Top dark pill */}
@@ -159,10 +159,10 @@ export default function Features() {
                 <span className="font-sans text-white/50 text-sm">{card02.progress}</span>
               </div>
               <div className="flex gap-1.5 h-1.5">
-                <div className="flex-1 bg-[#ff5500]/92 rounded-full"></div>
-                <div className="flex-1 bg-[#ff5500]/92 rounded-full"></div>
-                <div className="flex-1 bg-[#ff5500]/92 rounded-full"></div>
-                <div className="flex-1 bg-[#ff5500]/92 rounded-full"></div>
+                <div className="flex-1 bg-[#003D2C] rounded-full"></div>
+                <div className="flex-1 bg-[#003D2C] rounded-full"></div>
+                <div className="flex-1 bg-[#003D2C] rounded-full"></div>
+                <div className="flex-1 bg-[#003D2C] rounded-full"></div>
               </div>
             </div>
 
@@ -172,7 +172,7 @@ export default function Features() {
                 <h3 className="text-3xl font-semibold text-black leading-none tracking-tight max-w-[150px]">
                   {card02.sectionTitle}
                 </h3>
-                <div className="w-14 h-14 rounded-full bg-[#ff5500]/92 flex items-center justify-center text-white shadow-md">
+                <div className="w-14 h-14 rounded-full bg-[#003D2C] flex items-center justify-center text-white shadow-md">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
                 </div>
               </div>
@@ -227,11 +227,11 @@ export default function Features() {
 
               {/* Progress bar pill */}
               <div className="w-full h-[52px] bg-neutral-100/92 rounded-full mb-2 flex relative overflow-hidden shadow-inner p-1">
-                <div className="h-full w-full bg-gradient-to-r from-[#ff6b2b]/92 to-[#ff5500]/92 rounded-full shadow-sm" />
+                <div className="h-full w-full bg-gradient-to-r from-[#004D38] to-[#003D2C] rounded-full shadow-sm" />
               </div>
 
               <div className="flex justify-end mb-6">
-                <span className="font-sans text-sm font-medium">Status: <span className="text-[#ff5500]/92">{card03.status}</span></span>
+                <span className="font-sans text-sm font-medium">Status: <span className="text-[#003D2C]">{card03.status}</span></span>
               </div>
 
               <p className="font-sans text-[18px] text-neutral-500 mb-6 leading-relaxed hidden sm:block">

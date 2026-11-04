@@ -24,7 +24,7 @@ export default function Contact() {
             } 
           }
         }}
-        className="relative w-full max-w-[1600px] mx-auto rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-gradient-to-br from-orange-500 to-orange-600 flex flex-col items-center text-center px-6 py-12 md:py-16 shadow-2xl"
+        className="relative w-full max-w-[1600px] mx-auto rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-gradient-to-br from-[#004D38] to-[#003D2C] flex flex-col items-center text-center px-6 py-12 md:py-16 shadow-2xl"
       >
         {/* Animated ASCII wave background */}
         <AsciiWaveBackground />

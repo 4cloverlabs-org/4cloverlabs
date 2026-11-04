@@ -11,11 +11,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routeImages: Record<string, string[]> = {
     '': [
       `${baseUrl}/favicon.ico`,
+      `${baseUrl}/4cloverlabs_color.svg`,
       `${baseUrl}/4cloverlabs-white-withoutbg.png`,
       `${baseUrl}/4cloverlabs-black-withoutbg.png`,
       `${baseUrl}/hero-bg.png`
     ],
     '/about': [
+      `${baseUrl}/4cloverlabs_withoutbg.png`,
       `${baseUrl}/about_workspace_cinematic.png`,
       `${baseUrl}/about_studio_architectural.png`
     ],
@@ -24,10 +26,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `${baseUrl}/cta.png`
     ],
     '/portfolio': [
-      `${baseUrl}/pf-1.png`,
-      `${baseUrl}/pf-2.png`,
-      `${baseUrl}/pf-3.png`,
-      `${baseUrl}/pf-4.png`
+      `${baseUrl}/business/anclone-hero.png`,
+      `${baseUrl}/business/linksmeet.jpg`,
+      `${baseUrl}/business/expantra.png`
     ],
     '/blog': [
       `${baseUrl}/blog_featured.png`

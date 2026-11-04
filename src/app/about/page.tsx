@@ -26,7 +26,7 @@ const team = [
     link: "https://x.com",
     bio: "Marcus shapes the overarching strategy and market positioning for our internal ventures.",
     specialty: ["AI GTM strategy", "Automation", "Product validation"],
-    ventures: ["LinksMeet", "SailMail"]
+    ventures: ["LINKSMEET", "SailMail"]
   },
   {
     name: "Candace Baker",
@@ -56,7 +56,7 @@ const team = [
     link: "https://linkedin.com",
     bio: "James turns complex AI concepts into robust, production-ready applications.",
     specialty: ["Full-stack Dev", "AI Engineering", "Performance Optimization"],
-    ventures: ["LinksMeet", "ContextCapsule"]
+    ventures: ["LINKSMEET", "ContextCapsule"]
   },
 ];
 
@@ -203,7 +203,7 @@ export default function About() {
   const [isLogoLoaded, setIsLogoLoaded] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[var(--background)] overflow-x-hidden selection:bg-[#ff4f00] selection:text-white relative">
+    <div className="min-h-screen bg-[var(--background)] overflow-x-hidden selection:bg-[#003D2C] selection:text-white relative">
       <Watermark />
       <Header />
 
@@ -265,7 +265,7 @@ export default function About() {
                   className="group relative inline-flex items-center gap-4 pl-6 pr-1.5 py-1.5 bg-[#1a1a1a] text-white rounded-[1rem] font-sans text-[15px] font-medium transition-all hover:bg-black shadow-lg shadow-black/10 hover:shadow-xl hover:shadow-black/20 hover:-translate-y-0.5"
                 >
                   See Our Ventures
-                  <span className="w-9 h-9 rounded-[0.6rem] bg-gradient-to-br from-orange-400 to-orange-500 flex items-center justify-center shadow-inner shadow-white/20 transition-transform group-hover:scale-105">
+                  <span className="w-9 h-9 rounded-[0.6rem] bg-[#003D2C] flex items-center justify-center shadow-inner shadow-white/20 transition-transform group-hover:scale-105">
                     <svg className="w-4 h-4 text-white transform transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                       <line x1="7" y1="17" x2="17" y2="7" />
                       <polyline points="7 7 17 7 17 17" />
@@ -275,17 +275,17 @@ export default function About() {
               </motion.div>
             </div>
 
-            <motion.div
+            <motion.div 
               initial={{ opacity: 0, scale: 0.95 }}
-              animate={isLogoLoaded ? { opacity: 0.4, scale: 1 } : { opacity: 0, scale: 0.95 }}
+              animate={isLogoLoaded ? { opacity: 0.5, scale: 1 } : { opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              className="lg:col-span-5 flex justify-center lg:justify-end -translate-y-10 lg:-translate-y-20 relative min-h-[300px] lg:min-h-[400px] items-center"
+              className="lg:col-span-5 flex justify-center lg:justify-end -translate-y-6 lg:-translate-y-12 relative min-h-[360px] lg:min-h-[480px] items-center"
             >
               {/* Soft Ambient Blend Aura */}
               <div 
                 className="absolute inset-0 pointer-events-none blur-3xl opacity-50"
                 style={{
-                  background: "radial-gradient(circle at center, rgba(0,0,0,0.06) 0%, rgba(250,250,250,0) 70%)"
+                  background: "radial-gradient(circle at center, rgba(0,61,44,0.08) 0%, rgba(250,250,250,0) 70%)"
                 }}
               />
               {!isLogoLoaded && (
@@ -294,11 +294,11 @@ export default function About() {
                 </div>
               )}
               <Image
-                src="/4cloverlabs-white-withoutbg.png"
+                src="/4cloverlabs_withoutbg.png"
                 alt="4CloverLabs Logo"
-                width={500}
-                height={500}
-                className={`w-full max-w-[500px] h-auto object-contain transition-opacity duration-700 [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_80%)] mix-blend-multiply ${isLogoLoaded ? 'opacity-100' : 'opacity-0'}`}
+                width={700}
+                height={700}
+                className={`w-full max-w-[560px] sm:max-w-[620px] lg:max-w-[700px] xl:max-w-[760px] lg:scale-130 xl:scale-140 origin-center lg:origin-right h-auto object-contain transition-opacity duration-700 [mask-image:radial-gradient(ellipse_at_center,black_50%,transparent_85%)] mix-blend-multiply ${isLogoLoaded ? 'opacity-100' : 'opacity-0'}`}
                 onLoad={() => setIsLogoLoaded(true)}
                 priority
               />
@@ -474,7 +474,7 @@ export default function About() {
                       href={member.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-10 h-10 flex items-center justify-center border border-neutral-300 text-neutral-700 hover:bg-orange-500 hover:border-orange-500 hover:text-white transition-all duration-300"
+                      className="w-10 h-10 flex items-center justify-center border border-neutral-300 text-neutral-700 hover:bg-[#003D2C] hover:border-[#003D2C] hover:text-white transition-all duration-300"
                       aria-label={`${member.name} on ${member.social}`}
                     >
                       {member.social === "x" ? <XIcon /> : <LinkedInIcon />}

@@ -86,6 +86,7 @@ export default function Header() {
           font-weight: 600;
           color: var(--foreground);
           letter-spacing: -0.03em;
+          line-height: 1;
           transition: color 0.3s;
         }
 
@@ -185,17 +186,7 @@ export default function Header() {
       <div className={`header-root${scrolled ? " scrolled" : ""}`}>
         <div className="header-inner">
           {/* Logo */}
-          <Link href="/" style={{ display: "flex", alignItems: "center", gap: "0.5rem", textDecoration: "none", zIndex: 60 }}>
-            <img
-              src={scrolled && !isMobileMenuOpen ? "/4cloverlabs-black-withoutbg.png" : "/4cloverlabs-white-withoutbg.png"}
-              alt="4CloverLabs Logo"
-              style={{
-                width: "1.75rem",
-                height: "1.75rem",
-                objectFit: "contain",
-                filter: isMobileMenuOpen ? "brightness(0) invert(1)" : "none"
-              }}
-            />
+          <Link href="/" style={{ display: "inline-flex", alignItems: "center", textDecoration: "none", zIndex: 60 }}>
             <span className="header-logo-text" style={{ color: isMobileMenuOpen ? "#ffffff" : undefined }}>
               4cloverlabs
             </span>

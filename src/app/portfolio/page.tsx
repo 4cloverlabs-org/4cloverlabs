@@ -45,7 +45,7 @@ export default function Portfolio() {
   const project = PROJECTS[active];
 
   return (
-    <div className="min-h-screen bg-[var(--background)] flex flex-col font-sans overflow-x-hidden selection:bg-[#ff4f00] selection:text-white">
+    <div className="min-h-screen bg-[var(--background)] flex flex-col font-sans overflow-x-hidden selection:bg-[#003D2C] selection:text-white">
       <Header />
 
       <style>{`
@@ -115,7 +115,7 @@ export default function Portfolio() {
                     className="group relative inline-flex items-center gap-4 pl-6 pr-1.5 py-1.5 bg-[#1a1a1a] text-white rounded-[1rem] font-sans text-[15px] font-medium transition-all hover:bg-black shadow-lg shadow-black/10 hover:shadow-xl hover:shadow-black/20 hover:-translate-y-0.5"
                   >
                     Preview
-                    <span className="w-9 h-9 rounded-[0.6rem] bg-gradient-to-br from-orange-400 to-orange-500 flex items-center justify-center shadow-inner shadow-white/20 transition-transform group-hover:scale-105">
+                    <span className="w-9 h-9 rounded-[0.6rem] bg-[#003D2C] flex items-center justify-center shadow-inner shadow-white/20 transition-transform group-hover:scale-105">
                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="square" strokeLinejoin="miter">
                         <path d="M2 12L12 2M12 2H5.5M12 2V8.5" />
                       </svg>
@@ -150,6 +150,7 @@ export default function Portfolio() {
                       fill
                       sizes="(max-width: 1024px) 100vw, calc(100vw - 480px)"
                       priority={i === 0}
+                      unoptimized
                       className={`object-cover transition-all duration-700 group-hover:scale-105 ${i === active
                         ? "mix-blend-normal opacity-100"
                         : "mix-blend-luminosity opacity-40"
@@ -158,7 +159,7 @@ export default function Portfolio() {
 
                     {/* Floating label on hover */}
                     <div className="absolute top-6 right-6 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <span className="bg-gradient-to-br from-orange-500 to-orange-600 text-white px-4 py-2 font-mono font-bold text-xs uppercase tracking-widest shadow-md rounded-lg">
+                      <span className="bg-[#003D2C] text-white px-4 py-2 font-mono font-bold text-xs uppercase tracking-widest shadow-md rounded-lg">
                         View Project ↗
                       </span>
                     </div>

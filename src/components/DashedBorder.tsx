@@ -34,7 +34,7 @@ export function SectionDivider({ bgColor = "transparent", withText = false }: Se
           className="relative px-6 text-[10px] uppercase tracking-widest text-neutral-400 font-mono flex items-center gap-2"
           style={{ backgroundColor: bgColor !== "transparent" ? bgColor : undefined }}
         >
-          <CloverIcon className="w-3 h-3 text-[#ff4f00]" />
+          <CloverIcon className="w-3 h-3 text-[#003D2C]" />
           4CloverLabs
         </div>
       ) : (

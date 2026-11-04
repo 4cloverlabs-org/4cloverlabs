@@ -23,12 +23,47 @@ export interface Product {
 export const products: Product[] = [
   {
     id: "01",
+    name: "ANCLONE",
+    slug: "anclone",
+    image: "/business/anclone-hero.png",
+    description: "Create videos with a face that feels real.",
+    details: "AnClone is an AI-powered synthetic media platform and NVIDIA Inception Program member that generates hyper-realistic video avatars and voice clones. Produce lifelike interactive digital twins and scale personalized video content in minutes.",
+    client: "ANCLONE",
+    duration: "3 Months",
+    year: "2026",
+    industry: "Generative AI & Synthetic Media",
+    liveUrl: "https://avatar-production-3eee.up.railway.app/",
+    tags: ["AI Avatars", "Voice Synthesis", "Digital Twins", "NVIDIA Inception"],
+    secondaryImages: [
+      "/business/anclone-hero.png",
+      "/business/anclone-avatar.png",
+      "/Anclone.png"
+    ],
+    subservices: [
+      {
+        title: "Model Architecture",
+        items: ["Voice Synthesis Pipeline", "Facial Motion Mapping", "Low-latency Inference Engine"]
+      },
+      {
+        title: "Platform Infrastructure",
+        items: ["Real-time Audio Processing", "Multilingual Localization", "Security & Voice Watermarking"]
+      },
+      {
+        title: "Integration & Delivery",
+        items: ["REST & Streaming APIs", "Enterprise Dashboard", "Custom Avatar Studio"]
+      }
+    ],
+    problem: "Scaling personalized video and audio content for global audiences is time-consuming, expensive, and limited by human studio recording hours.",
+    whatWeDid: "We engineered an end-to-end synthetic avatar and voice cloning engine that generates photorealistic digital twins with accurate lip sync and natural intonation in dozens of languages."
+  },
+  {
+    id: "02",
     name: "LINKSMEET",
     slug: "linksmeet",
     image: "/business/linksmeet.jpg",
     description: "AI-powered cold email automation platform.",
-    details: "LinksMeet enables businesses to automate personalized cold outreach without losing control. Create intelligent email sequences, schedule follow-ups, track engagement, and let AI optimize your campaigns-all while keeping every interaction fully customizable and managed by your team.",
-    client: "LinksMeet",
+    details: "LINKSMEET enables businesses to automate personalized cold outreach without losing control. Create intelligent email sequences, schedule follow-ups, track engagement, and let AI optimize your campaigns-all while keeping every interaction fully customizable and managed by your team.",
+    client: "LINKSMEET",
     duration: "3 Months",
     year: "2026",
     industry: "Marketing & Sales Automation",
@@ -56,7 +91,7 @@ export const products: Product[] = [
     whatWeDid: "We built a next-generation automation system that uses custom personalization engines to dynamically adjust body copy and follow-ups. The result is a platform that maintains high deliverability while scaling personalized messages to hundreds of leads."
   },
   {
-    id: "02",
+    id: "03",
     name: "EXPANTRA",
     slug: "expantra",
     image: "/business/expantra.png",
@@ -88,37 +123,5 @@ export const products: Product[] = [
     ],
     problem: "Many businesses struggle to find a single partner capable of handling both high-performance custom development and cutting-edge artificial intelligence integrations, leading to disjointed products and delayed launches.",
     whatWeDid: "We designed a unified system that bridges custom web development and intelligent agents. By utilizing modern web stacks and seamless AI model integrations, we created scalable digital tools that deliver high performance and real business automation."
-  },
-  {
-    id: "03",
-    name: "PROD3",
-    slug: "prod3",
-    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&q=80&w=1200",
-    description: "",
-    details: ""
-  },
-  {
-    id: "04",
-    name: "PROD4",
-    slug: "prod4",
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1200",
-    description: "",
-    details: ""
-  },
-  {
-    id: "05",
-    name: "PROD5",
-    slug: "prod5",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200",
-    description: "",
-    details: ""
-  },
-  {
-    id: "06",
-    name: "PROD6",
-    slug: "prod6",
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200",
-    description: "",
-    details: ""
   }
 ];

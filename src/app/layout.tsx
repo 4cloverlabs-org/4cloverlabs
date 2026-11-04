@@ -15,11 +15,12 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "any" },
       { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
       { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/White%20abstract%20logo%20on%20dark%20green.png", sizes: "954x954", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
     ],
-    shortcut: "/favicon.ico",
+    shortcut: "/favicon-32x32.png",
     apple: [
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
@@ -31,9 +32,9 @@ export const metadata: Metadata = {
     siteName: "4CloverLabs",
     images: [
       {
-        url: "/4cloverlabs-favicon.png",
-        width: 512,
-        height: 512,
+        url: "/4cloverlabs_color.svg",
+        width: 1254,
+        height: 1254,
         alt: "4CloverLabs Logo",
       },
     ],
@@ -51,9 +52,10 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "4CloverLabs",
+    "legalName": "4CLOVERLABS LLP",
     "url": "https://www.4cloverlabs.com",
-    "logo": "https://www.4cloverlabs.com/4cloverlabs-favicon.png",
-    "image": "https://www.4cloverlabs.com/4cloverlabs-favicon.png",
+    "logo": "https://www.4cloverlabs.com/4cloverlabs_color.svg",
+    "image": "https://www.4cloverlabs.com/4cloverlabs_color.svg",
     "sameAs": [
       "https://www.4cloverlabs.com"
     ]
