@@ -32,7 +32,7 @@ export const products: Product[] = [
     duration: "3 Months",
     year: "2026",
     industry: "Generative AI & Synthetic Media",
-    liveUrl: "https://avatar-production-3eee.up.railway.app/",
+    liveUrl: "https://anclone.com",
     tags: ["AI Avatars", "Voice Synthesis", "Digital Twins", "NVIDIA Inception"],
     secondaryImages: [
       "/business/anclone-hero.png",
