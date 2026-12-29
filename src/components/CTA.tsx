@@ -6,69 +6,167 @@ import AsciiWaveBackground from "./AsciiWaveBackground";
 
 export default function Contact() {
   return (
-    <section id="contact" className="relative w-full pt-16 pb-24 px-4 md:px-8 flex flex-col items-center justify-center z-20">
+    <section
+      id="contact"
+      className="relative w-full overflow-hidden bg-gradient-to-br from-[#004D38] to-[#003D2C] py-20 md:py-28 px-6 flex flex-col items-center justify-center text-center z-20"
+    >
+      {/* Animated ASCII wave background */}
+      <AsciiWaveBackground />
+
       <motion.div
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.2 }}
         variants={{
-          hidden: { opacity: 0, y: 30 },
-          visible: { 
-            opacity: 1, 
-            y: 0, 
-            transition: { 
-              duration: 0.8, 
+          hidden: { opacity: 0, y: 24 },
+          visible: {
+            opacity: 1,
+            y: 0,
+            transition: {
+              duration: 0.7,
               ease: "easeOut",
               staggerChildren: 0.08,
-              delayChildren: 0.2
-            } 
-          }
+              delayChildren: 0.1,
+            },
+          },
         }}
-        className="relative w-full max-w-[1600px] mx-auto rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-gradient-to-br from-[#004D38] to-[#003D2C] flex flex-col items-center text-center px-6 py-12 md:py-16 shadow-2xl"
+        className="relative z-10 w-full max-w-6xl mx-auto flex flex-col items-center"
       >
-        {/* Animated ASCII wave background */}
-        <AsciiWaveBackground />
+        {/* 2-Line Display Headline */}
+        <motion.h2
+          variants={{
+            hidden: { opacity: 0, y: 24 },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.6, ease: "easeOut" },
+            },
+          }}
+          className="text-[clamp(2.5rem,5.5vw,4.5rem)] font-medium text-white leading-[1.03] tracking-tight mb-10 m-0"
+        >
+          Stop sitting on ideas.
+          <br />
+          Start building.
+        </motion.h2>
 
-        {/* Abstract Corner Shapes (mimicking the faint shapes in the reference image) */}
-        <div className="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] bg-white rounded-[3rem] rotate-45 pointer-events-none opacity-[0.03] blur-sm"></div>
-        <div className="absolute bottom-0 right-0 translate-x-1/4 translate-y-1/4 w-[450px] h-[450px] bg-white rounded-[4rem] rotate-[30deg] pointer-events-none opacity-[0.03] blur-sm"></div>
+        {/* Studio & Venture Collage Strip: LINKSMEET, ANCLONE, EXPANTRA */}
+        <motion.div
+          variants={{
+            hidden: { opacity: 0, scale: 0.97 },
+            visible: {
+              opacity: 1,
+              scale: 1,
+              transition: { duration: 0.6, ease: "easeOut" },
+            },
+          }}
+          className="flex flex-wrap items-center justify-center gap-3 md:gap-4 mb-10"
+        >
+          {/* ANCLONE Landing Page */}
+          <div className="relative w-40 h-26 md:w-56 md:h-36 overflow-hidden bg-white/10 shadow-xl">
+            <img
+              src="/business/anclone-hero.png"
+              alt="ANCLONE Landing Page"
+              className="w-full h-full object-cover object-top"
+            />
+          </div>
 
-        <div className="relative z-10 flex flex-col items-center gap-6">
-          <motion.h2 
-            variants={{
-              hidden: { opacity: 0, y: 30 },
-              visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
-            }}
-            className="text-[clamp(2.2rem,5vw,4.5rem)] font-bold text-white leading-[1.1] tracking-tight max-w-[800px]"
-          >
-            Stop sitting on ideas.<br className="hidden md:block" /> Start building.
-          </motion.h2>
-          <motion.p 
-            variants={{
-              hidden: { opacity: 0, y: 20 },
-              visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
-            }}
-            className="font-sans text-base md:text-xl text-white/90 font-medium leading-relaxed max-w-[650px] mb-4"
-          >
-            If you have a bold idea, we have the engineering team, the shared tools, and the drive to build it.
-          </motion.p>
+          {/* ANCLONE Logo */}
+          <div className="relative w-14 h-14 md:w-20 md:h-20 bg-white flex items-center justify-center p-3 shadow-xl">
+            <img
+              src="/Anclone.png"
+              alt="ANCLONE Logo"
+              className="w-full h-full object-contain"
+            />
+          </div>
 
-          <motion.div 
-            variants={{
-              hidden: { opacity: 0, y: 15, scale: 0.97 },
-              visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.6, ease: "easeOut" } }
-            }}
-            className="flex flex-col sm:flex-row gap-4 items-center justify-center w-full sm:w-auto mt-2"
+          {/* LINKSMEET Landing Page */}
+          <div className="relative w-40 h-26 md:w-56 md:h-36 overflow-hidden bg-white/10 shadow-xl">
+            <img
+              src="/business/linksmeet.jpg"
+              alt="LINKSMEET Landing Page"
+              className="w-full h-full object-cover object-top"
+            />
+          </div>
+
+          {/* LINKSMEET Logo */}
+          <div className="relative w-14 h-14 md:w-20 md:h-20 bg-white flex items-center justify-center p-3 shadow-xl">
+            <img
+              src="/linksmeet.png"
+              alt="LINKSMEET Logo"
+              className="w-full h-full object-contain"
+            />
+          </div>
+
+          {/* EXPANTRA Landing Page */}
+          <div className="relative w-40 h-26 md:w-56 md:h-36 overflow-hidden bg-white/10 shadow-xl">
+            <img
+              src="/business/expantra.png"
+              alt="EXPANTRA Landing Page"
+              className="w-full h-full object-cover object-center"
+            />
+          </div>
+
+          {/* EXPANTRA Logo */}
+          <div className="relative w-14 h-14 md:w-20 md:h-20 bg-white flex items-center justify-center p-2.5 shadow-xl">
+            <img
+              src="/logo-mail.jpg"
+              alt="EXPANTRA Logo"
+              className="w-full h-full object-cover"
+            />
+          </div>
+        </motion.div>
+
+        {/* Subtitle */}
+        <motion.p
+          variants={{
+            hidden: { opacity: 0, y: 16 },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.6, ease: "easeOut" },
+            },
+          }}
+          className="font-sans text-base md:text-lg text-white/85 font-normal leading-relaxed max-w-xl mb-10 m-0"
+        >
+          If you have a bold idea, we have the engineering team, the shared
+          tools, and the drive to build it.
+        </motion.p>
+
+        {/* Large Underlined CTA Link with Circular Arrow */}
+        <motion.div
+          variants={{
+            hidden: { opacity: 0, y: 14 },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.55, ease: "easeOut" },
+            },
+          }}
+        >
+          <Link
+            href="/contact"
+            className="group inline-flex items-center gap-4 text-white no-underline"
           >
-            <Link
-              href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 bg-white text-neutral-900 rounded-full font-semibold text-[15px] transition-transform hover:scale-105 shadow-xl shadow-black/10"
-            >
+            <span className="inline-flex items-center justify-center w-8 h-8 md:w-10 md:h-10 rounded-full border-2 border-white text-white group-hover:bg-white group-hover:text-[#003D2C] transition-all duration-200 shrink-0">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="transition-transform duration-200 group-hover:translate-x-0.5"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </span>
+            <span className="text-[clamp(2rem,4vw,3.5rem)] font-medium tracking-tight leading-none border-b-[3px] border-white pb-1 group-hover:text-white/90 transition-colors">
               Get Started
-            </Link>
-
-          </motion.div>
-        </div>
+            </span>
+          </Link>
+        </motion.div>
       </motion.div>
     </section>
   );

@@ -3,10 +3,12 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
 import ImageCards from "@/components/OurProcess";
+import BeyondLaunch from "@/components/BeyondLaunch";
+import FAQ from "@/components/FAQ";
 import Contact from "@/components/CTA";
 import Footer from "@/components/Footer";
 import { DashedBorderWrapper, SectionDivider } from "@/components/DashedBorder";
-import { BlueprintGrid, SectionWatermark, DotGrid } from "@/components/AbstractPatterns";
+import { SectionWatermark } from "@/components/AbstractPatterns";
 
 export default function Home() {
   return (
@@ -14,37 +16,84 @@ export default function Home() {
       <Header />
 
       <main className="relative w-full">
-        {/* HERO - #FAFAFA */}
-        <section className="relative bg-[#FAFAFA] overflow-hidden">
-          <DotGrid opacity={0.03} />
+        {/* HERO - Crunch Texture */}
+        <section
+          className="relative bg-[#ECEBE9] overflow-hidden"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
           <Hero />
         </section>
 
-        <SectionDivider bgColor="#F7F7F7" />
+        <SectionDivider bgColor="#ECEBE9" />
 
-        {/* FEATURES - #F7F7F7 */}
-        <section className="relative bg-[#F7F7F7] overflow-hidden">
-          <BlueprintGrid opacity={0.04} />
-          <SectionWatermark text="BUILD" className="top-20 left-10" />
+        {/* FEATURES - Crunch Texture */}
+        <section
+          className="relative bg-[#ECEBE9] overflow-hidden"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
           <DashedBorderWrapper>
             <Features />
           </DashedBorderWrapper>
         </section>
 
-        <SectionDivider bgColor="#F3F3F3" />
+        <SectionDivider bgColor="#ECEBE9" />
 
-        {/* PROCESS - #F3F3F3 */}
-        <section className="relative bg-[#F3F3F3] overflow-clip">
+        {/* PROCESS - Crunch Texture */}
+        <section
+          className="relative bg-[#ECEBE9] overflow-clip"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
           <SectionWatermark text="SYSTEMS" className="bottom-10 right-10" />
           <DashedBorderWrapper>
             <ImageCards />
           </DashedBorderWrapper>
         </section>
-        <SectionDivider bgColor="#FAFAFA" />
+        <SectionDivider bgColor="#ECEBE9" />
 
-        {/* CTA - #FAFAFA */}
-        <section className="relative bg-[#FAFAFA] overflow-hidden">
-          <DotGrid opacity={0.05} />
+        {/* BEYOND LAUNCH - Crunch Texture + Atmospheric Banner */}
+        <section
+          className="relative bg-[#ECEBE9] overflow-hidden"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
+          <DashedBorderWrapper>
+            <BeyondLaunch />
+          </DashedBorderWrapper>
+        </section>
+
+        <SectionDivider bgColor="#ECEBE9" />
+
+        {/* FAQ - Solid #ECEBE9 */}
+        <section className="relative bg-[#ECEBE9] overflow-clip">
+          <FAQ />
+        </section>
+
+        <SectionDivider bgColor="#ECEBE9" />
+
+        {/* CTA - Crunch Texture */}
+        <section
+          className="relative bg-[#ECEBE9] overflow-hidden"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
           <SectionWatermark text="VENTURE" className="top-0 left-1/2 -translate-x-1/2 opacity-30" />
           <Contact />
         </section>

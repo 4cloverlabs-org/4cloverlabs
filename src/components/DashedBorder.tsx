@@ -29,20 +29,13 @@ export function SectionDivider({ bgColor = "transparent", withText = false }: Se
     <div className="relative w-full h-0 z-20 flex items-center justify-center">
       <div className="absolute w-full h-[1px] bg-neutral-200/60" />
       
-      {withText ? (
+      {withText && (
         <div 
           className="relative px-6 text-[10px] uppercase tracking-widest text-neutral-400 font-mono flex items-center gap-2"
           style={{ backgroundColor: bgColor !== "transparent" ? bgColor : undefined }}
         >
           <CloverIcon className="w-3 h-3 text-[#003D2C]" />
           4CloverLabs
-        </div>
-      ) : (
-        <div 
-          className="relative w-8 h-8 rounded-full border border-neutral-200/60 flex items-center justify-center"
-          style={{ backgroundColor: bgColor !== "transparent" ? bgColor : undefined, backdropFilter: bgColor === "transparent" ? "blur(4px)" : "none" }}
-        >
-          <div className="w-1.5 h-1.5 rounded-full bg-neutral-300" />
         </div>
       )}
     </div>

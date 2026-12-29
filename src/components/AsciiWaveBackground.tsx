@@ -38,7 +38,7 @@ export default function AsciiWaveBackground() {
       canvas.style.width = `${width}px`;
       canvas.style.height = `${height}px`;
 
-      ctx.scale(dpr, dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.font = "9px monospace";
       ctx.textBaseline = "top";
 
@@ -46,8 +46,15 @@ export default function AsciiWaveBackground() {
       rows = Math.ceil(height / CHAR_HEIGHT);
     };
 
-    // Initialize dimensions
+    // Initialize dimensions & observe parent size changes
     resizeCanvas();
+
+    const resizeObserver = new ResizeObserver(() => {
+      resizeCanvas();
+    });
+    if (canvas.parentElement) {
+      resizeObserver.observe(canvas.parentElement);
+    }
 
     window.addEventListener("resize", resizeCanvas);
 
@@ -97,6 +104,7 @@ export default function AsciiWaveBackground() {
     render();
 
     return () => {
+      resizeObserver.disconnect();
       window.removeEventListener("resize", resizeCanvas);
       cancelAnimationFrame(animationFrameId);
     };
