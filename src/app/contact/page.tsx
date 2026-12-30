@@ -11,7 +11,14 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen bg-[var(--background)] overflow-x-hidden selection:bg-[#003D2C] selection:text-white flex flex-col">
+    <div
+      className="min-h-screen bg-[#ECEBE9] overflow-x-hidden selection:bg-[#003D2C] selection:text-white flex flex-col"
+      style={{
+        backgroundImage: "url('/crunch-bg.webp')",
+        backgroundRepeat: "repeat",
+        backgroundSize: "600px 600px",
+      }}
+    >
       <Header />
 
       <main className="flex-grow pt-32 pb-24 px-4 md:px-8">

@@ -42,19 +42,6 @@ export default function Features() {
           }}
           className="flex flex-col items-start text-left mb-12 md:mb-14"
         >
-          <motion.span
-            variants={{
-              hidden: { opacity: 0, y: 12 },
-              visible: {
-                opacity: 1,
-                y: 0,
-                transition: { duration: 0.5, ease: "easeOut" },
-              },
-            }}
-            className="font-mono text-xs font-semibold text-[#003D2C] tracking-widest mb-3"
-          >
-            [ WHAT WE DO ]
-          </motion.span>
           <motion.h2
             variants={{
               hidden: { opacity: 0, y: 20 },
@@ -64,7 +51,7 @@ export default function Features() {
                 transition: { duration: 0.6, ease: "easeOut" },
               },
             }}
-            className="text-[clamp(2rem,4vw,3.25rem)] font-medium text-neutral-900 leading-[1.08] tracking-tight mb-4 max-w-3xl"
+            className="text-[clamp(2rem,4vw,3.25rem)] font-bold text-neutral-900 leading-[1.08] tracking-tight mb-4 max-w-3xl"
           >
             Everything you need to build what&apos;s next.
           </motion.h2>
@@ -115,7 +102,7 @@ export default function Features() {
               <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-[10px] bg-[#003D2C] z-0" />
 
               {/* Top: Clean Title */}
-              <h3 className="relative z-10 text-[1.75rem] md:text-[2rem] font-medium text-[#1a1a1a] group-hover:text-white tracking-tight leading-tight transition-colors duration-300">
+              <h3 className="relative z-10 text-[1.75rem] md:text-[2rem] font-bold text-[#1a1a1a] group-hover:text-white tracking-tight leading-tight transition-colors duration-300">
                 {card.title}
               </h3>
 

@@ -51,7 +51,7 @@ export default function FAQ() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left Column: Sticky Heading */}
           <div className="lg:col-span-5 lg:sticky lg:top-32">
-            <h2 className="text-[clamp(2.25rem,4vw,3.5rem)] font-medium text-[#1a1a1a] leading-[1.05] tracking-tight m-0">
+            <h2 className="text-[clamp(2.25rem,4vw,3.5rem)] font-bold text-[#1a1a1a] leading-[1.05] tracking-tight m-0">
               Frequently
               <br />
               asked questions

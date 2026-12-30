@@ -1,8 +1,8 @@
 /* CSS RESET & VARIABLES */
 :root {
-    --font-sans: 'Inter', sans-serif;
-    --font-display: 'Manrope', sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'Cactus Classical Serif', serif;
+    --font-display: 'Cactus Classical Serif', serif;
+    --font-mono: 'Cactus Classical Serif', serif;
 
     --background: #F5F5F5;
     --foreground: #1c1c1c;

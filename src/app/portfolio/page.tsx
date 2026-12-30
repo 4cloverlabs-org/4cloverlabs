@@ -45,7 +45,7 @@ export default function Portfolio() {
   const project = PROJECTS[active];
 
   return (
-    <div className="min-h-screen bg-[var(--background)] flex flex-col font-sans overflow-x-hidden selection:bg-[#003D2C] selection:text-white">
+    <div className="min-h-screen bg-[#FAF9F6] flex flex-col font-sans overflow-x-hidden selection:bg-[#003D2C] selection:text-white">
       <Header />
 
       <style>{`
@@ -86,7 +86,7 @@ export default function Portfolio() {
 
             {/* Dynamic: headline + description */}
             <div className="mt-4 flex-1">
-              <div className="inline-block px-4 py-1.5 border border-[var(--color-border)] bg-[var(--color-border)] text-xs font-bold uppercase tracking-widest font-mono mb-8 shadow-sm rounded-md">
+              <div className="inline-block px-4 py-1.5 border border-[var(--color-border)] bg-[var(--color-border)] text-xs font-bold uppercase tracking-widest font-mono mb-8 rounded-md">
                 Portfolio
               </div>
               <AnimatePresence mode="wait">
@@ -97,7 +97,7 @@ export default function Portfolio() {
                   exit={{ y: -20, opacity: 0 }}
                   transition={{ duration: 0.3, ease: "easeInOut" }}
                 >
-                  <h1 className="text-5xl lg:text-[4rem] font-semibold tracking-tight uppercase leading-[1.0] text-[#111111] mb-8">
+                  <h1 className="text-5xl lg:text-[4rem] font-bold tracking-tight uppercase leading-[1.0] text-[#111111] mb-8">
                     {project.headline.split("\n").map((line, i, arr) => (
                       <span key={i}>
                         {line}
@@ -112,10 +112,10 @@ export default function Portfolio() {
                     href={project.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group relative inline-flex items-center gap-4 pl-6 pr-1.5 py-1.5 bg-[#1a1a1a] text-white rounded-[1rem] font-sans text-[15px] font-medium transition-all hover:bg-black shadow-lg shadow-black/10 hover:shadow-xl hover:shadow-black/20 hover:-translate-y-0.5"
+                    className="group relative inline-flex items-center gap-4 pl-6 pr-1.5 py-1.5 bg-[#1a1a1a] text-white rounded-[1rem] font-sans text-[15px] font-medium transition-all hover:bg-black hover:-translate-y-0.5"
                   >
                     Preview
-                    <span className="w-9 h-9 rounded-[0.6rem] bg-[#003D2C] flex items-center justify-center shadow-inner shadow-white/20 transition-transform group-hover:scale-105">
+                    <span className="w-9 h-9 rounded-[0.6rem] bg-[#003D2C] flex items-center justify-center transition-transform group-hover:scale-105">
                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="square" strokeLinejoin="miter">
                         <path d="M2 12L12 2M12 2H5.5M12 2V8.5" />
                       </svg>
@@ -143,7 +143,7 @@ export default function Portfolio() {
                   className="block group"
                   ref={(el) => { refs.current[i] = el as HTMLDivElement | null; }}
                 >
-                  <div className="w-full aspect-[4/3] lg:aspect-[16/10] relative overflow-hidden bg-[#111111] border border-[var(--color-border)] shadow-xl rounded-2xl">
+                  <div className="w-full aspect-[4/3] lg:aspect-[16/10] relative overflow-hidden bg-[#111111] border border-[var(--color-border)] rounded-2xl">
                     <Image
                       src={p.image}
                       alt={p.headline.replace("\n", " ")}
@@ -159,7 +159,7 @@ export default function Portfolio() {
 
                     {/* Floating label on hover */}
                     <div className="absolute top-6 right-6 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <span className="bg-[#003D2C] text-white px-4 py-2 font-mono font-bold text-xs uppercase tracking-widest shadow-md rounded-lg">
+                      <span className="bg-[#003D2C] text-white px-4 py-2 font-mono font-bold text-xs uppercase tracking-widest rounded-lg">
                         View Project ↗
                       </span>
                     </div>

@@ -61,11 +61,11 @@ export default function BeyondLaunch() {
                 transition: { duration: 0.6, ease: "easeOut" },
               },
             }}
-            className="text-[clamp(1.35rem,2.1vw,2rem)] font-medium text-[#1a1a1a] leading-[1.2] tracking-tight m-0"
+            className="text-[clamp(1.5rem,2.4vw,2.25rem)] font-bold text-[#1a1a1a] leading-[1.2] tracking-tight m-0"
           >
-            4CloverLabs doesn&apos;t stop when a product ships. We operate,
-            <br className="hidden lg:block" /> scale, and compound every venture
-            from within our studio.
+            4CloverLabs doesn&apos;t stop at launch.
+            <br className="hidden lg:block" /> We operate and scale every
+            venture in-house.
           </motion.h2>
         </motion.div>
       </div>
@@ -121,7 +121,7 @@ export default function BeyondLaunch() {
                 href={card.href}
                 className="group flex flex-col justify-between bg-[#FAF9F6] p-9 md:p-11 min-h-[380px] md:min-h-[420px] transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl no-underline"
               >
-                <h3 className="text-[1.75rem] md:text-[2.15rem] font-medium text-[#1a1a1a] leading-[1.15] tracking-tight whitespace-pre-line m-0">
+                <h3 className="text-[1.75rem] md:text-[2.15rem] font-bold text-[#1a1a1a] leading-[1.15] tracking-tight whitespace-pre-line m-0">
                   {card.title}
                 </h3>
 

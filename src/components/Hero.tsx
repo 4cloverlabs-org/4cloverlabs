@@ -30,7 +30,7 @@ export default function Hero() {
         className="relative z-10 flex-1 flex flex-col items-center justify-center px-4 md:px-8 text-center max-w-7xl mx-auto w-full py-16 md:py-24 will-change-transform"
       >
         {/* Headline */}
-        <h1 className="text-[clamp(2.15rem,4.4vw,4.25rem)] font-medium text-[#1a1a1a] leading-[1.05] tracking-tight mb-5 mx-auto">
+        <h1 className="text-[clamp(2.15rem,4.4vw,4.25rem)] font-bold text-[#1a1a1a] leading-[1.05] tracking-tight mb-5 mx-auto">
           <span className="block md:whitespace-nowrap">Engineering Intelligent Systems</span>
           <span className="block md:whitespace-nowrap">Built for Scalable Growth.</span>
         </h1>

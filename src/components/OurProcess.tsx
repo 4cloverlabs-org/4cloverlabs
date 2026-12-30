@@ -55,11 +55,7 @@ export default function ProcessSection() {
           />
 
           <div className="relative z-10 w-full max-w-2xl">
-            <span className="font-mono text-sm font-semibold text-white/80 tracking-widest mb-6 block">
-              [ OUR PROCESS ]
-            </span>
-
-            <h2 className="text-[clamp(2.85rem,5.2vw,5.25rem)] font-medium text-white leading-[0.98] tracking-[-0.03em] mb-8">
+            <h2 className="text-[clamp(2.85rem,5.2vw,5.25rem)] font-bold text-white leading-[0.98] tracking-[-0.03em] mb-8">
               A simple process built for complex systems.
             </h2>
 
@@ -83,7 +79,7 @@ export default function ProcessSection() {
                 className="group py-7 md:py-8 first:pt-0 last:pb-0 cursor-default"
               >
                 <div className="inline-flex items-center gap-3.5 mb-3">
-                  <h3 className="text-2xl md:text-[2rem] font-medium text-[#1a1a1a] group-hover:text-[#003D2C] tracking-tight leading-none transition-colors duration-200 m-0">
+                  <h3 className="text-2xl md:text-[2rem] font-bold text-[#1a1a1a] group-hover:text-[#003D2C] tracking-tight leading-none transition-colors duration-200 m-0">
                     {step.title}
                   </h3>
                   <span className="inline-flex items-center justify-center w-7 h-7 rounded-full border-[1.5px] border-[#1a1a1a] group-hover:border-[#003D2C] group-hover:bg-[#003D2C] group-hover:text-white group-hover:translate-x-1 text-[#1a1a1a] transition-all duration-200 shrink-0 translate-y-[-1px]">

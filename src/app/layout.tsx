@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Playfair_Display } from "next/font/google";
+import { Cactus_Classical_Serif } from "next/font/google";
 import "./globals.css";
 
-// Using Playfair Display as an open-source placeholder for the commercial Abigeta font
-const abigetaPlaceholder = Playfair_Display({
-  variable: "--font-abigeta",
+const cactusClassicalSerif = Cactus_Classical_Serif({
+  weight: "400",
+  variable: "--font-cactus-classical-serif",
   subsets: ["latin"],
 });
 
@@ -64,7 +64,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${abigetaPlaceholder.variable} antialiased`}
+      className={`${cactusClassicalSerif.variable} antialiased`}
     >
       <head>
         <script

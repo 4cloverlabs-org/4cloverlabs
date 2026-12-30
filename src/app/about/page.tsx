@@ -220,9 +220,16 @@ export default function About() {
         }
       `}</style>
 
-      <DashedBorderWrapper bgColor="#FAFAFA">
-        {/* ── SECTION 1: HERO (Warm-white) ── */}
-        <section className="relative pt-36 pb-28 px-6 lg:px-16 overflow-hidden bg-[#FAFAFA]">
+      <DashedBorderWrapper bgColor="#ECEBE9">
+        {/* ── SECTION 1: HERO (Crunch Texture) ── */}
+        <section
+          className="relative pt-36 pb-20 px-6 lg:px-16 overflow-hidden bg-[#ECEBE9]"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
           <div className="absolute inset-0 architectural-grid pointer-events-none opacity-80" />
 
           {/* Soft Cream Glow */}
@@ -239,7 +246,7 @@ export default function About() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: "easeOut" }}
-                className="text-4xl md:text-7xl font-semibold leading-[0.95] tracking-tight uppercase mb-8 text-neutral-950"
+                className="text-4xl md:text-7xl font-bold leading-[0.95] tracking-tight uppercase mb-8 text-neutral-950"
               >
                 The Studio That <br />Builds Its Own <br />AI Companies.
               </motion.h1>
@@ -306,66 +313,21 @@ export default function About() {
           </div>
         </section>
 
-        {/* ── SECTION 2: CINEMATIC MONOCHROME PHOTOGRAPHY 1 ── */}
-        <ParallaxImage src="/about_studio_architectural.png" alt="Architectural concrete facade" />
+        <SectionDivider bgColor="#ECEBE9" />
 
-        <div className="h-24 bg-gradient-to-b from-neutral-950 to-[#F7F7F7] relative z-20"></div>
-
-        {/* ── SECTION 3: MISSION & PHILOSOPHY (Cool-white) ── */}
-        <section className="relative py-24 px-6 lg:px-16 bg-[#F7F7F7] overflow-hidden bg-texture">
-          {/* Soft Blue Radial Glow */}
-          <div
-            className="absolute left-1/4 top-1/4 w-[600px] h-[600px] pointer-events-none opacity-40 blur-[120px]"
-            style={{
-              background: "radial-gradient(circle, rgba(191, 219, 254, 0.6) 0%, rgba(243, 246, 250, 0) 70%)"
-            }}
-          />
-
-          <div className="relative z-10 max-w-7xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-              <motion.div
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.8 }}
-                className="lg:col-span-5"
-              >
-                <div className="inline-block px-4 py-1.5 border border-neutral-800 text-[10px] font-bold uppercase tracking-widest font-mono mb-6 shadow-sm bg-neutral-900 text-white">
-                  OUR PHILOSOPHY
-                </div>
-                <h2 className="text-3xl md:text-5xl font-semibold uppercase leading-none tracking-tight text-neutral-900 mb-8">
-                  The Manifesto.
-                </h2>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.8, delay: 0.2 }}
-                className="lg:col-span-7"
-              >
-                <div className="text-xl md:text-3xl font-mono leading-relaxed text-neutral-800 space-y-6">
-                  <p className="font-bold text-neutral-950 uppercase border-b border-neutral-300 pb-4">No client work.</p>
-                  <p className="font-bold text-neutral-950 uppercase border-b border-neutral-300 pb-4">No agency model.</p>
-                  <p className="font-bold text-neutral-950 uppercase border-b border-neutral-300 pb-4">No chasing trends.</p>
-                  <p className="pt-4 text-neutral-600 font-normal">
-                    Every product begins with a real problem, is engineered in-house, and remains part of our ecosystem.
-                  </p>
-                </div>
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
-
-
-        {/* ── SECTION 5: STATS & METRICS (Warm-white) ── */}
-        <section className="relative py-24 bg-[#F3F3F3] overflow-hidden">
+        {/* ── SECTION 5: STATS & METRICS (Crunch Texture) ── */}
+        <section
+          className="relative py-24 bg-[#ECEBE9] overflow-hidden"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
           <div className="absolute inset-0 architectural-grid pointer-events-none opacity-60" />
 
           <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-16">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-0 border border-neutral-300 bg-white shadow-sm w-full relative">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full relative">
               {stats.map((s, i) => {
                 const numericTarget = parseInt(s.value.replace(/\D/g, ""), 10);
                 return (
@@ -374,21 +336,18 @@ export default function About() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6, delay: i * 0.1 }}
-                    className={`p-10 flex flex-col justify-between min-h-[220px] border-b md:border-b-0 md:border-r border-neutral-300 ${i === 2 ? "md:border-r-0" : ""
-                      }`}
+                    className="group bg-[#FAF9F6] border border-neutral-200/80 border-b-[5px] border-b-[#003D2C] p-8 md:p-10 flex flex-col justify-between min-h-[250px] md:min-h-[280px] transition-colors duration-200"
                     key={i}
                   >
-                    <div className="mb-4">
-                      <span className="text-5xl md:text-6xl font-semibold tracking-tighter text-neutral-900 leading-none block mb-2">
+                    <div className="text-3xl md:text-[2.45rem] font-bold tracking-tight text-[#1a1a1a] leading-[1.1]">
+                      <span className="text-[#003D2C]">
                         <Counter target={numericTarget} suffix={s.suffix} />
-                      </span>
-                      <span className="text-xl font-bold tracking-tight text-neutral-800 uppercase">
-                        {s.label}
-                      </span>
+                      </span>{" "}
+                      <span>{s.label}</span>
                     </div>
-                    <div className="text-sm text-neutral-600 font-mono leading-relaxed mt-auto">
+                    <p className="font-sans text-base md:text-[1.15rem] text-neutral-700 leading-snug mt-auto pt-16 m-0">
                       {s.description}
-                    </div>
+                    </p>
                   </motion.div>
                 );
               })}
@@ -398,8 +357,15 @@ export default function About() {
 
 
 
-        {/* ── SECTION 7: TEAM (Warm-white) ── */}
-        <section className="py-32 px-6 lg:px-16 bg-[#F5F5F2] overflow-hidden relative">
+        {/* ── SECTION 7: TEAM (Crunch Texture) ── */}
+        <section
+          className="py-32 px-6 lg:px-16 bg-[#ECEBE9] overflow-hidden relative"
+          style={{
+            backgroundImage: "url('/crunch-bg.webp')",
+            backgroundRepeat: "repeat",
+            backgroundSize: "600px 600px",
+          }}
+        >
           <div className="absolute inset-0 architectural-grid pointer-events-none opacity-40" />
 
           <div className="relative z-10 max-w-7xl mx-auto">
@@ -409,7 +375,7 @@ export default function About() {
                 <div className="inline-block px-4 py-1.5 border border-neutral-800 text-[10px] font-bold uppercase tracking-widest font-mono mb-6 shadow-sm bg-neutral-900 text-white">
                   STUDIO ARCHITECTS
                 </div>
-                <h2 className="text-4xl md:text-6xl font-semibold tracking-tighter uppercase leading-none text-neutral-950">
+                <h2 className="text-4xl md:text-6xl font-bold tracking-tighter uppercase leading-none text-neutral-950">
                   Our Expert Team.
                 </h2>
               </div>
